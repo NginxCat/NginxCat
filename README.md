@@ -10,19 +10,11 @@
 
 <p align="center">
   <kbd>&nbsp;Software Development&nbsp;</kbd> &nbsp;&bull;&nbsp;
-  <kbd>&nbsp;Reverse Engineering&nbsp;</kbd> &nbsp;&bull;&nbsp;
-  <kbd>&nbsp;Game Hacking&nbsp;</kbd>
+  <kbd>&nbsp;Reverse Engineering&nbsp;</kbd> &nbsp;
 </p>
-
-<br>
 
 <h3 align="center">&gt; recent projects</h3>
 
-<p align="center">
-  <a href="https://github.com/NginxCat/FiveM.OffsetDumper">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NginxCat&repo=FiveM.OffsetDumper&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=8b949e&border_radius=8" width="390" alt="FiveM.OffsetDumper" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/NginxCat/cs2visuals"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NginxCat&repo=cs2visuals&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=8b949e&border_radius=8" width="380" alt="cs2visuals" /></a>&nbsp;&nbsp;<a href="https://github.com/NginxCat/cs2glow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NginxCat&repo=cs2glow&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e&icon_color=8b949e&border_radius=8" width="380" alt="cs2glow" /></a>
