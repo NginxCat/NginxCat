@@ -1,0 +1,64 @@
+<svg fill="none" viewBox="0 0 640 104" width="640" height="104" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+        .hero {
+          width: 640px;
+          height: 104px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          background: transparent;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+        }
+        .title {
+          font-size: 30px;
+          font-weight: 700;
+          letter-spacing: -0.5px;
+          color: #f0f6fc;
+          line-height: 1.15;
+        }
+        .motto {
+          margin-top: 6px;
+          font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+          font-size: 12.5px;
+          color: #8b949e;
+        }
+        .meta {
+          margin-top: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          white-space: nowrap;
+          font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+          font-size: 11px;
+          color: #c9d1d9;
+        }
+        .sep {
+          color: #484f58;
+        }
+      </style>
+
+      <div class="hero">
+        <div class="title">NginxCat</div>
+        <div class="motto">"cat goes meow, pointers go brrr"</div>
+        <div class="meta">
+          <span>Reverse Engineering</span>
+          <span class="sep">/</span>
+          <span>C++</span>
+          <span class="sep">/</span>
+          <span>Python</span>
+          <span class="sep">/</span>
+          <span>DE &#183; EN</span>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
